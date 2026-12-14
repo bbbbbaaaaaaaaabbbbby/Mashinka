@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <style>
+            @keyframes beshenaya_animaciya {
+                from {
+                    transform: translate(-200px, 0px);
+                }
+
+                to {
+                    transform: translate(calc(100vw - 250px), 0px);
+                }
+            }
+
+            div {
+                width: 200px;
+                height: 75px;
+                background-color: red;
+                animation: beshenaya_animaciya 10s ease-in-out forwards;
+            }
+
+            .wheel {
+                border-radius: 50% 50%;
+                width: 30px;
+                height: 30px;
+                background-color: black;
+                animation: none;
+            }
+
+            .left {
+                position: fixed;
+                left: 30px;
+                top: 75px;
+            }
+
+            .right {
+                position: fixed;
+                left: 150px;
+                top: 75px;
+            }
+
+            .smaller_div {
+                width: 40px;
+                height: 15px;
+                background-color: white;
+                position: fixed;
+                right: 20px;
+                top: 10px;
+                animation: none;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+
+        </header>
+        <main>
+            <div>
+                <p style="position: fixed; left: 40%; color: white; font-size: larger;">ТЦК</p>
+                <div class="wheel left"/>
+                <div class="wheel right"/>
+                <div class="smaller_div"/>
+            </div>
+        </main>
+        <footer>
+
+        </footer>
+    </body>
+</html>
